@@ -80,7 +80,7 @@ manju-3d-male-studio/
 先下载本仓库:点右上角绿色 **Code → Download ZIP** 后解压,或者:
 
 ```bash
-git clone https://github.com/Fujunhao2008/manju-3d-male-studio.git
+git clone https://github.com/yun-drift-07/manju-3d-male-studio.git
 ```
 
 然后按你用的工具选一种方式:
